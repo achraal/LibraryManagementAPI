@@ -1,7 +1,5 @@
 ﻿using LibraryManagementAPI.Models;
-using System.Collections.Generic;
 using Microsoft.EntityFrameworkCore;
-using LibraryManagementAPI.Models;
 
 
 namespace LibraryManagementAPI.Data
